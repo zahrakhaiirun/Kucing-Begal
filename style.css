@@ -239,3 +239,35 @@ footer p { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+
+/* Foto Kucing Begal yang bisa diklik untuk memutar suara */
+.featured-sound-card {
+  margin: 22px 0 28px;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid #f5d4ad;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.featured-sound-card h2 { margin: 0 0 14px; font-size: clamp(1.25rem, 3.5vw, 1.8rem); }
+.featured-cat-sound {
+  display: block;
+  position: relative;
+  width: min(100%, 650px);
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 18px;
+  background: #ffe7c6;
+  cursor: pointer;
+  font: inherit;
+}
+.featured-cat-sound img { display: block; width: 100%; max-height: 430px; object-fit: cover; border-radius: 18px; transition: transform .2s ease; }
+.featured-cat-sound:hover img { transform: scale(1.015); }
+.featured-cat-sound:focus-visible { outline: 4px solid var(--orange); outline-offset: 4px; }
+.photo-play-label { display: block; padding: 11px 14px; background: var(--night); color: white; font-weight: 900; font-size: .84rem; letter-spacing: .03em; }
+.sound-status { margin: 12px 0 7px; color: var(--ink-soft); font-size: .94rem; }
+.featured-sound-card audio { display: block; width: min(100%, 650px); margin: 8px auto 0; }

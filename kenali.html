@@ -21,7 +21,21 @@
     <a href="cerita.html">📜 Legenda Gang</a>
   </nav>
   <main>
-    <p class="page-intro">Klik tombol di setiap kartu untuk membuka “pernyataan” si kucing. Seluruh profil di bawah adalah karakter humor rekaan. 😹</p>
+    <p class="page-intro">Klik foto asli Kucing Begal di bawah untuk mendengar suaranya. Setelah itu, buka tombol pernyataan di setiap kartu untuk membaca tingkah para kucing. Seluruh profil adalah humor rekaan. 😹</p>
+
+    <section class="featured-sound-card" aria-labelledby="suara-kucing-title">
+      <h2 id="suara-kucing-title">📸 Tekan fotonya, dengarkan meong-nya!</h2>
+      <button class="featured-cat-sound" type="button" onclick="putarSuaraKucing()" aria-label="Putar suara Kucing Begal">
+        <img src="kucing-begal.jpg" alt="Foto delapan kucing yang menjadi wajah Kucing Begal" loading="lazy">
+        <span class="photo-play-label">▶ KLIK FOTO UNTUK MEMUTAR SUARA</span>
+      </button>
+      <p id="status-suara-kucing" class="sound-status" aria-live="polite">Sentuh atau klik foto untuk memutar suara kucing.</p>
+      <audio id="suara-kucing-begal" controls preload="none">
+        <source src="suara-kucing-begal.mp3" type="audio/mpeg">
+        Browser lu tidak mendukung audio MP3. Coba buka situs ini di Chrome atau Edge.
+      </audio>
+    </section>
+
     <div class="cat-grid">
       <article class="cat-card orange-cat">
         <div class="cat-art" role="img" aria-label="Emoji wajah kucing oren">😼</div>
@@ -87,6 +101,17 @@
   </main>
   <footer><p>🐾 Arsip Gang Meong · Semua nama dan “kasus” dibuat untuk bercanda.</p></footer>
   <script>
+    function putarSuaraKucing() {
+      const audio = document.getElementById('suara-kucing-begal');
+      const status = document.getElementById('status-suara-kucing');
+      audio.currentTime = 0;
+      audio.play().then(() => {
+        status.textContent = 'Meooong! Suara Kucing Begal sedang diputar. 😼';
+      }).catch(() => {
+        status.textContent = 'Audio belum bisa diputar. Coba tekan tombol ▶ pada pemutar audio di bawah foto.';
+      });
+    }
+
     function bukaPernyataan(id, pesan) {
       const tujuan = document.getElementById(id);
       tujuan.textContent = tujuan.textContent ? '' : '“' + pesan + '”';
