@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20243a">
+  <title>Kenali Kucing Begal — Arsip Gang Meong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header compact-header">
+    <p class="eyebrow">BERKAS IDENTITAS</p>
+    <h1>Kenali <span>Pelakunya</span></h1>
+    <p class="header-subtitle">Wajah-wajah yang katanya meresahkan isi mangkuk.</p>
+  </header>
+  <nav aria-label="Navigasi utama">
+    <a href="index.html">🏠 Beranda</a>
+    <a href="kenali.html" aria-current="page">🐈 Kenali Pelaku</a>
+    <a href="ancaman.html">🚨 Daftar Modus</a>
+    <a href="lestari.html">🫶 Cara Menghadapi</a>
+    <a href="cerita.html">📜 Legenda Gang</a>
+  </nav>
+  <main>
+    <p class="page-intro">Klik tombol di setiap kartu untuk membuka “pernyataan” si kucing. Seluruh profil di bawah adalah karakter humor rekaan. 😹</p>
+    <div class="cat-grid">
+      <article class="cat-card orange-cat">
+        <div class="cat-art" role="img" aria-label="Emoji wajah kucing oren">😼</div>
+        <span class="case-number">BERKAS 001</span>
+        <h2>Oyen si Penguasa Warung</h2>
+        <p><strong>Keahlian:</strong> duduk dekat etalase dan mengawasi lauk dengan sangat serius.</p>
+        <p><strong>Ciri khas:</strong> wajah polos setelah ketahuan mendekati ayam.</p>
+        <button type="button" class="action-button" onclick="bukaPernyataan('oyen', 'Saya cuma patroli. Kalau ayamnya pindah ke perut saya, itu di luar kendali.')">Buka pernyataan</button>
+        <p class="cat-statement" id="oyen" aria-live="polite"></p>
+      </article>
+
+      <article class="cat-card stripe-cat">
+        <div class="cat-art" role="img" aria-label="Emoji wajah kucing belang">🐯</div>
+        <span class="case-number">BERKAS 002</span>
+        <h2>Belang si Penjaga Gang</h2>
+        <p><strong>Keahlian:</strong> rebahan tepat di tengah jalan setapak.</p>
+        <p><strong>Ciri khas:</strong> menatap seolah-olah kamu harus menunjukkan kartu anggota.</p>
+        <button type="button" class="action-button" onclick="bukaPernyataan('belang', 'Jalan ini milik bersama. Tapi untuk lewat, silakan bilang: meong.')">Buka pernyataan</button>
+        <p class="cat-statement" id="belang" aria-live="polite"></p>
+      </article>
+
+      <article class="cat-card night-cat">
+        <div class="cat-art" role="img" aria-label="Emoji kucing hitam">🐈‍⬛</div>
+        <span class="case-number">BERKAS 003</span>
+        <h2>Si Hitam Ninja Malam</h2>
+        <p><strong>Keahlian:</strong> muncul tiba-tiba saat kamu membuka kulkas.</p>
+        <p><strong>Ciri khas:</strong> ahli menyelinap, terutama ketika terdengar bungkus makanan.</p>
+        <button type="button" class="action-button" onclick="bukaPernyataan('hitam', 'Aku tidak menghilang. Aku hanya beroperasi dalam mode hemat cahaya.')">Buka pernyataan</button>
+        <p class="cat-statement" id="hitam" aria-live="polite"></p>
+      </article>
+
+      <article class="cat-card cream-cat">
+        <div class="cat-art" role="img" aria-label="Emoji wajah kucing putih">😺</div>
+        <span class="case-number">BERKAS 004</span>
+        <h2>Putih si Perebut Kursi</h2>
+        <p><strong>Keahlian:</strong> mengambil tempat duduk tepat saat kamu berdiri sebentar.</p>
+        <p><strong>Ciri khas:</strong> tidur di kursi dengan ekspresi tidak bersalah.</p>
+        <button type="button" class="action-button" onclick="bukaPernyataan('putih', 'Kursi ini sudah kosong selama 3,7 detik. Secara hukum kucing, ini sah.')">Buka pernyataan</button>
+        <p class="cat-statement" id="putih" aria-live="polite"></p>
+      </article>
+
+      <article class="cat-card calico-cat">
+        <div class="cat-art" role="img" aria-label="Emoji kucing">😹</div>
+        <span class="case-number">BERKAS 005</span>
+        <h2>Calico si Auditor Snack</h2>
+        <p><strong>Keahlian:</strong> mengawasi setiap gigitan dan meminta “sampel”.</p>
+        <p><strong>Ciri khas:</strong> datang dari ruangan lain saat makanan dibuka.</p>
+        <button type="button" class="action-button" onclick="bukaPernyataan('calico', 'Saya melakukan pemeriksaan kualitas. Mohon serahkan remah biskuit untuk dianalisis.')">Buka pernyataan</button>
+        <p class="cat-statement" id="calico" aria-live="polite"></p>
+      </article>
+
+      <article class="cat-card grey-cat">
+        <div class="cat-art" role="img" aria-label="Emoji kucing abu-abu">🐱</div>
+        <span class="case-number">BERKAS 006</span>
+        <h2>Abu si Kolektor Kardus</h2>
+        <p><strong>Keahlian:</strong> menguasai kardus baru sebelum pemiliknya selesai membongkar.</p>
+        <p><strong>Ciri khas:</strong> menganggap kotak kosong sebagai properti mewah.</p>
+        <button type="button" class="action-button" onclick="bukaPernyataan('abu', 'Rumah kardus saya sederhana, tetapi biaya sewanya dibayar dengan satu kali dengkuran.')">Buka pernyataan</button>
+        <p class="cat-statement" id="abu" aria-live="polite"></p>
+      </article>
+    </div>
+    <section class="notice"><strong>Ingat:</strong> kucing yang mendekati makanan atau menghalangi jalan biasanya sedang penasaran, mencari perhatian, atau mencari tempat nyaman. Jangan menyakiti atau menakut-nakutinya.</section>
+  </main>
+  <footer><p>🐾 Arsip Gang Meong · Semua nama dan “kasus” dibuat untuk bercanda.</p></footer>
+  <script>
+    function bukaPernyataan(id, pesan) {
+      const tujuan = document.getElementById(id);
+      tujuan.textContent = tujuan.textContent ? '' : '“' + pesan + '”';
+    }
+  </script>
+</body>
+</html>
